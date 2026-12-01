@@ -1,6 +1,10 @@
-# noqeri-crypto
+# Cipher ()
 
-Part of the Noqeri project ecosystem.
+**Cryptography.**
+
+## Overview
+
+Cipher provides cryptographic primitives and higher-level utilities for secure data handling.
 
 ## License
 
