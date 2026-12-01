@@ -1,4 +1,4 @@
-# Cipher (noqeri-crypto)
+# Cipher
 
 **Cryptography.**
 
